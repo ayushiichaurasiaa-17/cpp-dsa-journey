@@ -20,6 +20,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0015-3sum) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0075-sort-colors](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0075-sort-colors) |
@@ -39,6 +40,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0075-sort-colors) |
 ## Sorting
@@ -66,4 +68,8 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0155-min-stack) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
