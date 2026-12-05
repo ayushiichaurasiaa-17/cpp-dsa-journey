@@ -71,6 +71,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0002-add-two-numbers) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0150-evaluate-reverse-polish-notation) |
 ## Design
 |  |
@@ -88,6 +89,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0002-add-two-numbers) |
 | [0142-linked-list-cycle-ii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0160-intersection-of-two-linked-lists) |
 | [0876-middle-of-the-linked-list](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0876-middle-of-the-linked-list) |
@@ -101,4 +103,8 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0142-linked-list-cycle-ii) |
+## Recursion
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
