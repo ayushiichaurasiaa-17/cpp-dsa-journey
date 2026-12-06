@@ -7,12 +7,14 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0020-valid-parentheses) |
+| [0224-basic-calculator](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0224-basic-calculator) |
 ## Stack
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0020-valid-parentheses) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0155-min-stack) |
+| [0224-basic-calculator](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0224-basic-calculator) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -77,6 +79,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | ------- |
 | [0002-add-two-numbers](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0002-add-two-numbers) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0224-basic-calculator](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0224-basic-calculator) |
 ## Design
 |  |
 | ------- |
@@ -115,4 +118,5 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | ------- |
 | [0002-add-two-numbers](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0002-add-two-numbers) |
 | [0203-remove-linked-list-elements](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0203-remove-linked-list-elements) |
+| [0224-basic-calculator](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0224-basic-calculator) |
 <!---LeetCode Topics End-->
