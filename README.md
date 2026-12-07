@@ -27,6 +27,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0001-two-sum](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0015-3sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0045-jump-game-ii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0045-jump-game-ii) |
 | [0075-sort-colors](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0075-sort-colors) |
@@ -52,6 +53,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0011-container-with-most-water](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0075-sort-colors](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0088-merge-sorted-array) |
 | [0142-linked-list-cycle-ii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0142-linked-list-cycle-ii) |
