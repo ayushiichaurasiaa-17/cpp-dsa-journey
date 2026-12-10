@@ -38,6 +38,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0150-evaluate-reverse-polish-notation](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0162-find-peak-element) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0283-move-zeroes) |
 | [0704-binary-search](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0912-sort-an-array) |
@@ -48,6 +49,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0162-find-peak-element) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0278-first-bad-version](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0704-binary-search) |
 ## Two Pointers
@@ -63,6 +65,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0088-merge-sorted-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0088-merge-sorted-array) |
 | [0142-linked-list-cycle-ii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0160-intersection-of-two-linked-lists) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0283-move-zeroes) |
 | [0876-middle-of-the-linked-list](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
