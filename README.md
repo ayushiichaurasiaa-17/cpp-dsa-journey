@@ -45,6 +45,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0283-move-zeroes](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0303-range-sum-query-immutable) |
 | [0525-contiguous-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0525-contiguous-array) |
+| [0560-subarray-sum-equals-k](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0912-sort-an-array) |
 | [0941-valid-mountain-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0941-valid-mountain-array) |
@@ -137,6 +138,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0142-linked-list-cycle-ii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0160-intersection-of-two-linked-lists) |
 | [0525-contiguous-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0525-contiguous-array) |
+| [0560-subarray-sum-equals-k](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0560-subarray-sum-equals-k) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -188,5 +190,6 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0209-minimum-size-subarray-sum](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0209-minimum-size-subarray-sum) |
 | [0303-range-sum-query-immutable](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0303-range-sum-query-immutable) |
 | [0525-contiguous-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0525-contiguous-array) |
+| [0560-subarray-sum-equals-k](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0560-subarray-sum-equals-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/1004-max-consecutive-ones-iii) |
 <!---LeetCode Topics End-->
