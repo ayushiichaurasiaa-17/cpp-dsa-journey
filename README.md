@@ -46,6 +46,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0704-binary-search](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0912-sort-an-array) |
 | [0941-valid-mountain-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0941-valid-mountain-array) |
+| [1004-max-consecutive-ones-iii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/1004-max-consecutive-ones-iii) |
 ## Binary Search
 |  |
 | ------- |
@@ -56,6 +57,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0209-minimum-size-subarray-sum](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0209-minimum-size-subarray-sum) |
 | [0278-first-bad-version](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0704-binary-search) |
+| [1004-max-consecutive-ones-iii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/1004-max-consecutive-ones-iii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -175,8 +177,10 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0003-longest-substring-without-repeating-characters](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0209-minimum-size-subarray-sum) |
+| [1004-max-consecutive-ones-iii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/1004-max-consecutive-ones-iii) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0209-minimum-size-subarray-sum) |
+| [1004-max-consecutive-ones-iii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/1004-max-consecutive-ones-iii) |
 <!---LeetCode Topics End-->
