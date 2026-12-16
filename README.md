@@ -43,6 +43,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0162-find-peak-element](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0209-minimum-size-subarray-sum) |
+| [0217-contains-duplicate](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0303-range-sum-query-immutable) |
 | [0525-contiguous-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0525-contiguous-array) |
@@ -86,6 +87,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0015-3sum](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0217-contains-duplicate) |
 | [0912-sort-an-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0912-sort-an-array) |
 ## Quicksort
 |  |
@@ -140,6 +142,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0128-longest-consecutive-sequence](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0128-longest-consecutive-sequence) |
 | [0142-linked-list-cycle-ii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0160-intersection-of-two-linked-lists) |
+| [0217-contains-duplicate](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0217-contains-duplicate) |
 | [0525-contiguous-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0974-subarray-sums-divisible-by-k) |
