@@ -76,6 +76,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0042-trapping-rain-water](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0088-merge-sorted-array) |
+| [0141-linked-list-cycle](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -130,6 +131,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | ------- |
 | [0002-add-two-numbers](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0141-linked-list-cycle](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0203-remove-linked-list-elements) |
@@ -142,6 +144,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0003-longest-substring-without-repeating-characters](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0128-longest-consecutive-sequence) |
+| [0141-linked-list-cycle](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0160-intersection-of-two-linked-lists) |
 | [0217-contains-duplicate](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0217-contains-duplicate) |
@@ -152,6 +155,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0142-linked-list-cycle-ii) |
 ## Recursion
 |  |
