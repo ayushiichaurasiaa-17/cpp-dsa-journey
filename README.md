@@ -50,6 +50,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0303-range-sum-query-immutable](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0303-range-sum-query-immutable) |
 | [0525-contiguous-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0560-subarray-sum-equals-k) |
+| [0643-maximum-average-subarray-i](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0704-binary-search) |
 | [0912-sort-an-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0912-sort-an-array) |
 | [0941-valid-mountain-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0941-valid-mountain-array) |
@@ -201,6 +202,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0003-longest-substring-without-repeating-characters](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0209-minimum-size-subarray-sum) |
+| [0643-maximum-average-subarray-i](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0643-maximum-average-subarray-i) |
 | [1004-max-consecutive-ones-iii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/1004-max-consecutive-ones-iii) |
 ## Prefix Sum
 |  |
