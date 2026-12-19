@@ -12,6 +12,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0224-basic-calculator](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0227-basic-calculator-ii) |
 | [0242-valid-anagram](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0242-valid-anagram) |
+| [0567-permutation-in-string](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0567-permutation-in-string) |
 ## Stack
 |  |
 | ------- |
@@ -85,6 +86,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0283-move-zeroes](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0287-find-the-duplicate-number) |
+| [0567-permutation-in-string](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0567-permutation-in-string) |
 | [0876-middle-of-the-linked-list](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Sorting
@@ -155,6 +157,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0242-valid-anagram](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0242-valid-anagram) |
 | [0525-contiguous-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0560-subarray-sum-equals-k) |
+| [0567-permutation-in-string](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0567-permutation-in-string) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0974-subarray-sums-divisible-by-k) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -202,6 +205,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0003-longest-substring-without-repeating-characters](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0209-minimum-size-subarray-sum) |
+| [0567-permutation-in-string](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0643-maximum-average-subarray-i) |
 | [1004-max-consecutive-ones-iii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/1004-max-consecutive-ones-iii) |
 ## Prefix Sum
