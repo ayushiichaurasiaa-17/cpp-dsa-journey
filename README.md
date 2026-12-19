@@ -40,6 +40,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0045-jump-game-ii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0053-maximum-subarray) |
+| [0056-merge-intervals](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0128-longest-consecutive-sequence) |
@@ -98,6 +99,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | ------- |
 | [0015-3sum](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0217-contains-duplicate) |
@@ -106,6 +108,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0075-sort-colors) |
 ## Bubble Sort
 |  |
