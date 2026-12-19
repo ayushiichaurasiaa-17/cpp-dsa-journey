@@ -39,6 +39,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0042-trapping-rain-water](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0049-group-anagrams) |
+| [0053-maximum-subarray](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0088-merge-sorted-array) |
 | [0128-longest-consecutive-sequence](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0128-longest-consecutive-sequence) |
@@ -136,6 +137,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | ------- |
 | [0042-trapping-rain-water](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0045-jump-game-ii) |
+| [0053-maximum-subarray](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0152-maximum-product-subarray) |
 ## Linked List
 |  |
@@ -180,6 +182,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0053-maximum-subarray) |
 | [0912-sort-an-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0912-sort-an-array) |
 ## Heap (Priority Queue)
 |  |
