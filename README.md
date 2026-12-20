@@ -58,6 +58,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0560-subarray-sum-equals-k](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0704-binary-search) |
+| [0705-design-hashset](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0705-design-hashset) |
 | [0912-sort-an-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0912-sort-an-array) |
 | [0941-valid-mountain-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0941-valid-mountain-array) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -130,6 +131,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | ------- |
 | [0155-min-stack](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0155-min-stack) |
 | [0303-range-sum-query-immutable](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0303-range-sum-query-immutable) |
+| [0705-design-hashset](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0705-design-hashset) |
 ## Greedy
 |  |
 | ------- |
@@ -151,6 +153,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0142-linked-list-cycle-ii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0203-remove-linked-list-elements) |
+| [0705-design-hashset](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0705-design-hashset) |
 | [0876-middle-of-the-linked-list](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Hash Table
@@ -169,6 +172,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0525-contiguous-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0567-permutation-in-string) |
+| [0705-design-hashset](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0705-design-hashset) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0974-subarray-sums-divisible-by-k) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -241,4 +245,8 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0287-find-the-duplicate-number) |
+## Hash Function
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0705-design-hashset) |
 <!---LeetCode Topics End-->
