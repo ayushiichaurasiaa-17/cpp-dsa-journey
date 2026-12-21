@@ -24,6 +24,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0224-basic-calculator](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0227-basic-calculator-ii) |
 | [0496-next-greater-element-i](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0739-daily-temperatures) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -63,6 +64,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0643-maximum-average-subarray-i](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0704-binary-search) |
 | [0705-design-hashset](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0705-design-hashset) |
+| [0739-daily-temperatures](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0739-daily-temperatures) |
 | [0912-sort-an-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0912-sort-an-array) |
 | [0941-valid-mountain-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0941-valid-mountain-array) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0974-subarray-sums-divisible-by-k) |
@@ -226,6 +228,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | ------- |
 | [0042-trapping-rain-water](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0496-next-greater-element-i) |
+| [0739-daily-temperatures](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0739-daily-temperatures) |
 ## Sliding Window
 |  |
 | ------- |
