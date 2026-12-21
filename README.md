@@ -14,6 +14,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0227-basic-calculator-ii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0227-basic-calculator-ii) |
 | [0242-valid-anagram](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0242-valid-anagram) |
 | [0567-permutation-in-string](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0567-permutation-in-string) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 ## Stack
 |  |
 | ------- |
@@ -153,6 +154,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0045-jump-game-ii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0152-maximum-product-subarray) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 ## Linked List
 |  |
 | ------- |
