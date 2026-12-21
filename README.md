@@ -51,6 +51,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0287-find-the-duplicate-number) |
 | [0303-range-sum-query-immutable](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0303-range-sum-query-immutable) |
@@ -71,6 +72,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0162-find-peak-element](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0209-minimum-size-subarray-sum) |
+| [0268-missing-number](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0704-binary-search) |
@@ -105,6 +107,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0088-merge-sorted-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0268-missing-number) |
 | [0912-sort-an-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0912-sort-an-array) |
 ## Quicksort
 |  |
@@ -126,6 +129,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0150-evaluate-reverse-polish-notation](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0224-basic-calculator](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0227-basic-calculator-ii) |
+| [0268-missing-number](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0268-missing-number) |
 ## Design
 |  |
 | ------- |
@@ -169,6 +173,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0160-intersection-of-two-linked-lists](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0160-intersection-of-two-linked-lists) |
 | [0217-contains-duplicate](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0268-missing-number) |
 | [0525-contiguous-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0567-permutation-in-string) |
@@ -240,6 +245,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 ## Bit Manipulation
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0287-find-the-duplicate-number) |
 ## Pigeonhole Principle
 |  |
