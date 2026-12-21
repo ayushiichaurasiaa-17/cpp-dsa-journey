@@ -23,6 +23,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0155-min-stack](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0155-min-stack) |
 | [0224-basic-calculator](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0227-basic-calculator-ii) |
+| [0496-next-greater-element-i](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0496-next-greater-element-i) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -56,6 +57,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0283-move-zeroes](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0287-find-the-duplicate-number) |
 | [0303-range-sum-query-immutable](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0303-range-sum-query-immutable) |
+| [0496-next-greater-element-i](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0643-maximum-average-subarray-i) |
@@ -176,6 +178,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0217-contains-duplicate](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0268-missing-number) |
+| [0496-next-greater-element-i](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0496-next-greater-element-i) |
 | [0525-contiguous-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0567-permutation-in-string) |
@@ -222,6 +225,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0042-trapping-rain-water) |
+| [0496-next-greater-element-i](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0496-next-greater-element-i) |
 ## Sliding Window
 |  |
 | ------- |
