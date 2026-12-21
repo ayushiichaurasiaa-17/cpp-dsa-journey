@@ -36,6 +36,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0041-first-missing-positive](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0049-group-anagrams) |
@@ -165,6 +166,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | ------- |
 | [0001-two-sum](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0041-first-missing-positive](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0128-longest-consecutive-sequence) |
