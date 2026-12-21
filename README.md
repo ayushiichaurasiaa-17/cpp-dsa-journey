@@ -115,6 +115,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0242-valid-anagram](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0268-missing-number) |
 | [0912-sort-an-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0912-sort-an-array) |
+| [3536-maximum-product-of-two-digits](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/3536-maximum-product-of-two-digits) |
 ## Quicksort
 |  |
 | ------- |
@@ -136,6 +137,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0224-basic-calculator](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0227-basic-calculator-ii) |
 | [0268-missing-number](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0268-missing-number) |
+| [3536-maximum-product-of-two-digits](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/3536-maximum-product-of-two-digits) |
 ## Design
 |  |
 | ------- |
