@@ -15,6 +15,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0242-valid-anagram](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0242-valid-anagram) |
 | [0567-permutation-in-string](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0567-permutation-in-string) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Stack
 |  |
 | ------- |
@@ -118,6 +119,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0628-maximum-product-of-three-numbers](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0628-maximum-product-of-three-numbers) |
 | [0912-sort-an-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0912-sort-an-array) |
 | [3536-maximum-product-of-two-digits](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/3536-maximum-product-of-two-digits) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Quicksort
 |  |
 | ------- |
@@ -152,6 +154,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | ------- |
 | [0011-container-with-most-water](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0045-jump-game-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -193,6 +196,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0567-permutation-in-string](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0567-permutation-in-string) |
 | [0705-design-hashset](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0705-design-hashset) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0974-subarray-sums-divisible-by-k) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -230,6 +234,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0912-sort-an-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Monotonic Stack
 |  |
 | ------- |
