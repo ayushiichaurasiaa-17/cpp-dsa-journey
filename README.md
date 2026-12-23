@@ -15,6 +15,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0242-valid-anagram](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0242-valid-anagram) |
 | [0567-permutation-in-string](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0567-permutation-in-string) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Stack
 |  |
@@ -163,6 +164,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0053-maximum-subarray](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0152-maximum-product-subarray) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/2262-total-appeal-of-a-string) |
 ## Linked List
 |  |
 | ------- |
@@ -196,6 +198,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0567-permutation-in-string](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0567-permutation-in-string) |
 | [0705-design-hashset](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0705-design-hashset) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0974-subarray-sums-divisible-by-k) |
+| [2262-total-appeal-of-a-string](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Floyd's Cycle Finding Algorithm
 |  |
