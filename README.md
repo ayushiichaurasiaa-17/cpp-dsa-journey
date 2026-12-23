@@ -150,6 +150,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0155-min-stack](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0155-min-stack) |
 | [0303-range-sum-query-immutable](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0303-range-sum-query-immutable) |
 | [0705-design-hashset](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0705-design-hashset) |
+| [0707-design-linked-list](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0707-design-linked-list) |
 ## Greedy
 |  |
 | ------- |
@@ -176,6 +177,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0203-remove-linked-list-elements](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0206-reverse-linked-list) |
 | [0705-design-hashset](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0705-design-hashset) |
+| [0707-design-linked-list](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Hash Table
