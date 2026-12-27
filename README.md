@@ -297,6 +297,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0094-binary-tree-inorder-traversal) |
+| [0450-delete-node-in-a-bst](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0450-delete-node-in-a-bst) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -305,4 +306,9 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0094-binary-tree-inorder-traversal) |
+| [0450-delete-node-in-a-bst](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0450-delete-node-in-a-bst) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0450-delete-node-in-a-bst](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0450-delete-node-in-a-bst) |
 <!---LeetCode Topics End-->
