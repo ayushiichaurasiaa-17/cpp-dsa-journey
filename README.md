@@ -25,6 +25,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0042-trapping-rain-water](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0042-trapping-rain-water) |
 | [0094-binary-tree-inorder-traversal](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0145-binary-tree-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0155-min-stack) |
 | [0224-basic-calculator](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0224-basic-calculator) |
@@ -299,6 +300,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0145-binary-tree-postorder-traversal) |
 | [0450-delete-node-in-a-bst](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0701-insert-into-a-binary-search-tree) |
@@ -307,11 +309,13 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0145-binary-tree-postorder-traversal) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0145-binary-tree-postorder-traversal) |
 | [0450-delete-node-in-a-bst](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0701-insert-into-a-binary-search-tree) |
