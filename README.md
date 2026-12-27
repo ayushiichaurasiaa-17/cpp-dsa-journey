@@ -23,6 +23,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | ------- |
 | [0020-valid-parentheses](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0042-trapping-rain-water) |
+| [0094-binary-tree-inorder-traversal](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0094-binary-tree-inorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0155-min-stack) |
 | [0224-basic-calculator](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0224-basic-calculator) |
@@ -292,4 +293,16 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0005-longest-palindromic-substring) |
+## Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0094-binary-tree-inorder-traversal) |
+## Depth-First Search
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0094-binary-tree-inorder-traversal) |
+## Binary Tree
+|  |
+| ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0094-binary-tree-inorder-traversal) |
 <!---LeetCode Topics End-->
