@@ -170,6 +170,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0045-jump-game-ii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0152-maximum-product-subarray) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/2262-total-appeal-of-a-string) |
@@ -233,6 +234,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0912-sort-an-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0912-sort-an-array) |
 ## Merge Sort
 |  |
@@ -311,6 +313,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0094-binary-tree-inorder-traversal](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0145-binary-tree-postorder-traversal) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Binary Tree
 |  |
 | ------- |
@@ -329,10 +332,12 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 ## Graph Theory
 |  |
 | ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 ## Shortest Path
 |  |
 | ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 ## Dijkstra's Algorithm
 |  |
@@ -346,4 +351,8 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 |  |
 | ------- |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0787-cheapest-flights-within-k-stops) |
 <!---LeetCode Topics End-->
