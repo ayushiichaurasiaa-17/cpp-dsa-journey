@@ -59,6 +59,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0200-number-of-islands](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0268-missing-number) |
@@ -281,6 +282,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0200-number-of-islands) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -313,6 +315,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0094-binary-tree-inorder-traversal](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0145-binary-tree-postorder-traversal) |
+| [0200-number-of-islands](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0200-number-of-islands) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Binary Tree
 |  |
@@ -354,5 +357,10 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0200-number-of-islands) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0787-cheapest-flights-within-k-stops) |
+## Matrix
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
