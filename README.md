@@ -235,6 +235,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0912-sort-an-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0912-sort-an-array) |
 ## Merge Sort
@@ -316,6 +317,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0144-binary-tree-preorder-traversal](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0145-binary-tree-postorder-traversal) |
 | [0200-number-of-islands](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0200-number-of-islands) |
+| [0743-network-delay-time](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Binary Tree
 |  |
@@ -335,16 +337,19 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 ## Graph Theory
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 ## Shortest Path
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0743-network-delay-time) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 ## Bellman–Ford Algorithm
 |  |
@@ -358,6 +363,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0200-number-of-islands) |
+| [0743-network-delay-time](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0743-network-delay-time) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Matrix
 |  |
