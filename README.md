@@ -74,6 +74,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0643-maximum-average-subarray-i](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0704-binary-search) |
 | [0705-design-hashset](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0706-design-hashmap) |
 | [0739-daily-temperatures](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0739-daily-temperatures) |
 | [0912-sort-an-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0912-sort-an-array) |
 | [0941-valid-mountain-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0941-valid-mountain-array) |
@@ -158,6 +159,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0155-min-stack](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0155-min-stack) |
 | [0303-range-sum-query-immutable](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0303-range-sum-query-immutable) |
 | [0705-design-hashset](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0707-design-linked-list) |
 ## Greedy
 |  |
@@ -189,6 +191,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0203-remove-linked-list-elements](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0206-reverse-linked-list) |
 | [0705-design-hashset](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -212,6 +215,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0560-subarray-sum-equals-k](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0567-permutation-in-string) |
 | [0705-design-hashset](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0706-design-hashmap) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0974-subarray-sums-divisible-by-k) |
 | [2262-total-appeal-of-a-string](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -301,6 +305,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0706-design-hashmap) |
 ## Manacher
 |  |
 | ------- |
