@@ -147,6 +147,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0002-add-two-numbers) |
+| [0070-climbing-stairs](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0224-basic-calculator](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0227-basic-calculator-ii) |
@@ -174,6 +175,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | [0042-trapping-rain-water](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0070-climbing-stairs) |
 | [0152-maximum-product-subarray](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0152-maximum-product-subarray) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
@@ -382,4 +384,8 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0215-kth-largest-element-in-an-array) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
