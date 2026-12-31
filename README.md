@@ -148,6 +148,7 @@ My C++ and DSA learning journey,including daily problem solving and implementati
 | ------- |
 | [0002-add-two-numbers](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0007-reverse-integer) |
+| [0009-palindrome-number](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0009-palindrome-number) |
 | [0070-climbing-stairs](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0224-basic-calculator](https://github.com/ayushiichaurasiaa-17/cpp-dsa-journey/tree/master/0224-basic-calculator) |
